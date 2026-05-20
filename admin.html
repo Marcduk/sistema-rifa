@@ -74,7 +74,7 @@
             const sold = Object.values(tickets).filter(t => t.status === 'sold');
             
             soldSpan.textContent = sold.length;
-            revenueSpan.textContent = `$${sold.length * 100}`;
+            revenueSpan.textContent = `$${(sold.length * 1.50).toFixed(2)} USD`;
             
             if (sold.length === 0) {
                 participantsList.innerHTML = '<div class="no-participants">No hay boletos vendidos aún</div>';
